@@ -1,0 +1,11 @@
+# Mantener las fotos y outputs personales fuera del repositorio
+instagram/source/*
+!instagram/source/.gitkeep
+instagram/output/*
+!instagram/output/.gitkeep
+instagram/fonts/*.ttf
+instagram/fonts/*.otf
+assets/photos/*
+!assets/photos/.gitkeep
+assets/music/*
+!assets/music/.gitkeep

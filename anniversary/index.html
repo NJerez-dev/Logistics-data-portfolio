@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversario, mi amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="kicker">Para ti</p>
+    <h1 class="title">Feliz Aniversario</h1>
+    <p class="subtitle">Un pequeño viaje por nuestros recuerdos</p>
+  </header>
+
+  <main class="carousel" aria-roledescription="carousel" aria-label="Carrusel de fotos de aniversario">
+    <button class="nav prev" aria-label="Foto anterior">&#10094;</button>
+
+    <div class="stage" id="stage">
+      <!-- Slides injected by script.js -->
+    </div>
+
+    <button class="nav next" aria-label="Siguiente foto">&#10095;</button>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="dots" id="dots" role="tablist" aria-label="Selector de foto"></div>
+
+    <div class="counter">
+      <span id="current">1</span> <span class="sep">/</span> <span id="total">0</span>
+    </div>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Reproducir música" title="Música">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M8 5v14l11-7z" />
+    </svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M6 5h4v14H6zM14 5h4v14h-4z" />
+    </svg>
+  </button>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/music/song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <footer class="footer">
+    <p>Hecho con <span class="heart">&#10084;</span> para ti</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
