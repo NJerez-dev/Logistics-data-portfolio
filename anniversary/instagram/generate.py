@@ -25,9 +25,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 # en el feed y favorece fotos retrato como las tuyas.
 CANVAS_W, CANVAS_H = 1080, 1350
 
-# Cambia esto cuando me digas el número y el nombre.
-YEARS = "{N}"               # ej: "5"
-HER_NAME = "{NOMBRE}"       # ej: "Sofía"
+# 10º aniversario. Cambia HER_NAME por su nombre si prefieres ("Sofía", etc.)
+YEARS = "10"
+HER_NAME = "mi amor"
 
 # Paleta romántica-elegante
 COLOR_BG_TOP = (255, 241, 243)
@@ -48,12 +48,16 @@ class Slide:
     subtitle: str = ""            # texto inferior
 
 
-# Orden narrativo del carrusel.
-# Edita los textos a tu gusto. Las fotos esperadas en source/ son:
-#   01_collage.jpg  -> collage colegial sepia (cómo empezó)
-#   02_olla_gato.jpg -> ella con la olla y el gato
-#   03_sushi.jpg   -> la cena de sushi
-#   04_juntos.jpg  -> ambos en el restaurante (cierre)
+# Orden narrativo del carrusel. Las fotos esperadas en source/ son:
+#   01_collage.jpg       -> collage colegial sepia (cómo empezó)
+#   02_olla_gato.jpg     -> ella con la olla y el gato
+#   03_abrazo_casa.jpg   -> selfie cariñoso en casa (gorra MK)
+#   04_selfie_bar.jpg    -> selfie en el bar (gorra negra, bebidas)
+#   05_sushi.jpg         -> cena de sushi
+#   06_beso_palapa.jpg   -> beso bajo la palapa, playa turquesa
+#   07_anillo.jpg        -> primer plano del anillo en su mano
+#   08_ella_anillo.jpg   -> ella escondiendo la cara mostrando el anillo
+#   09_juntos.jpg        -> ambos en el restaurante (sweater rojo)
 SLIDES: list[Slide] = [
     Slide(
         kind="title",
@@ -64,36 +68,65 @@ SLIDES: list[Slide] = [
     Slide(
         kind="photo",
         image="01_collage.jpg",
-        eyebrow="Cómo empezó todo",
+        eyebrow="Así empezó todo",
         title="Éramos casi unos niños",
-        subtitle="y ya sabíamos que algo aquí era distinto.",
+        subtitle="y ya sabíamos\nque aquí había algo distinto.",
     ),
     Slide(
         kind="photo",
         image="02_olla_gato.jpg",
         eyebrow="Los días normales",
-        title="Mis favoritos contigo",
-        subtitle="son los que no tienen nada de especial,\nexcepto que estás tú.",
+        title="Magia escondida",
+        subtitle="en lo simple, en lo cotidiano,\nen un plato compartido en la cama.",
     ),
     Slide(
         kind="photo",
-        image="03_sushi.jpg",
+        image="03_abrazo_casa.jpg",
+        eyebrow="Nuestro lugar",
+        title="Contigo, en casa",
+        subtitle="es donde mejor me siento\nen el mundo.",
+    ),
+    Slide(
+        kind="photo",
+        image="04_selfie_bar.jpg",
+        eyebrow="Las salidas",
+        title="Las risas tontas",
+        subtitle="los planes a media voz,\nlas miradas que se entienden solas.",
+    ),
+    Slide(
+        kind="photo",
+        image="05_sushi.jpg",
         eyebrow="Pequeños rituales",
         title="Cenas, risas, planes",
         subtitle="cada mesa que compartimos\nse siente como en casa.",
     ),
     Slide(
         kind="photo",
-        image="04_juntos.jpg",
-        eyebrow="Hoy",
-        title="Y aquí seguimos",
-        subtitle=f"gracias por {YEARS} años, mi amor.\nTe amo. ❤",
+        image="06_beso_palapa.jpg",
+        eyebrow="Lo que soñamos",
+        title="Viajes que se sienten\ncomo un sueño",
+        subtitle="y tú, en medio del mar y del cielo,\ndándole sentido a todo.",
     ),
     Slide(
-        kind="closing",
-        eyebrow="—",
-        title=f"Te amo,\n{HER_NAME}",
-        subtitle="Hoy, mañana y todos los días.",
+        kind="photo",
+        image="07_anillo.jpg",
+        eyebrow="Una promesa más",
+        title="Por todo lo vivido,\ny lo que viene",
+        subtitle="diez años no son el final,\nson apenas el comienzo.",
+    ),
+    Slide(
+        kind="photo",
+        image="08_ella_anillo.jpg",
+        eyebrow="Todavía no me lo creo",
+        title="Mi suerte\neres tú",
+        subtitle="gracias por decir que sí,\notra vez, todos los días.",
+    ),
+    Slide(
+        kind="photo",
+        image="09_juntos.jpg",
+        eyebrow="Hoy",
+        title="Y aquí seguimos",
+        subtitle=f"gracias por {YEARS} años, {HER_NAME}.\nTe amo. ❤",
     ),
 ]
 

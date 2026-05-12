@@ -6,12 +6,17 @@ Genera slides 1080×1350 (formato 4:5 de IG) listos para subir.
 
 Coloca tus fotos en `source/` con estos nombres exactos (o cambia las rutas en `generate.py`):
 
-| Archivo                | Contenido sugerido                             |
-| ---------------------- | ---------------------------------------------- |
-| `01_collage.jpg`       | Collage sepia colegial (cómo empezó todo)      |
-| `02_olla_gato.jpg`     | Ella con el gato y la olla                     |
-| `03_sushi.jpg`         | Cena de sushi                                  |
-| `04_juntos.jpg`        | Ambos en el restaurante (foto de cierre)       |
+| Archivo                  | Contenido                                              |
+| ------------------------ | ------------------------------------------------------ |
+| `01_collage.jpg`         | Collage sepia colegial (cómo empezó todo)              |
+| `02_olla_gato.jpg`       | Ella con el gato y la olla en la cama                  |
+| `03_abrazo_casa.jpg`     | Selfie cariñoso en casa (gorra MK + lentes)            |
+| `04_selfie_bar.jpg`      | Selfie en el bar (gorra negra, ella con bebida)        |
+| `05_sushi.jpg`           | Cena de sushi                                          |
+| `06_beso_palapa.jpg`     | Beso bajo la palapa, playa turquesa (Punta Cana)       |
+| `07_anillo.jpg`          | Primer plano del anillo en su mano                     |
+| `08_ella_anillo.jpg`     | Ella escondiendo la cara, mostrando el anillo          |
+| `09_juntos.jpg`          | Ambos en el restaurante (sweater rojo) — cierre        |
 
 > Si una foto falta, la slide se renderiza con un placeholder y un mensaje indicando qué archivo poner.
 
